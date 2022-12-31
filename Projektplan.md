@@ -1,1 +1,1 @@
-https://miro.com/welcomeonboard/TmNQeXJESHdhVHpIYVl0UlAzenlFdTdpUVJzMUloVG83VXFzaEFIbU40d25kMFdBZFdUemJSOVpKVGtrcDNCM3wzMDc0NDU3MzY1ODU3NTA1MzEyfDI=?share_link_id=376200471683
+https://miro.com/app/board/uXjVP2fu5zU=/?share_link_id=61969403003
