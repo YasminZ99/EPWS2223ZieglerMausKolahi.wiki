@@ -1,1 +1,1 @@
-https://miro.com/app/board/uXjVP2fu5zU=/?share_link_id=61969403003
+https://miro.com/app/board/uXjVP2fu5zU=/
